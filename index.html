@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Legal Advisory Aid Camp - Uganda</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <meta name="description" content="Paralegal aid services and arbitration settlement arrangements based in Ntinda, Kampala." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="TLAAC logo" class="logo" />
+        <span class="site-title">The Legal Advisory Aid Camp - Uganda</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-left">
+          <h1>Paralegal Aid & Arbitration in Ntinda, Kampala</h1>
+          <p>We provide accessible paralegal support and arbitration settlement arrangements to individuals, families, and communities across Uganda.</p>
+          <div class="cta">
+            <a class="btn" href="contact.html#contact-form">Get Help</a>
+            <a class="btn ghost" href="services.html">Our Services</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img src="assets/scale-3d.svg" alt="3D scale of justice" class="hero-logo" />
+        </div>
+      </div>
+    </section>
+
+    <section class="intro wrap">
+      <h2>Who we are</h2>
+      <p>The Legal Advisory Aid Camp — Uganda (TLAAC-U) is a paralegal aid organisation based in Ntinda, Kampala. We help people resolve disputes using mediation and arbitration, and we provide paralegal assistance for civil matters, documentation, and access to justice.</p>
+    </section>
+
+    <section class="services-preview wrap" id="services">
+      <h2>Our Services</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Paralegal Aid</h3>
+          <p>Assistance with legal documents, legal literacy, witness statements, and guidance to access legal remedies.</p>
+        </article>
+        <article class="card">
+          <h3>Arbitration & Mediation</h3>
+          <p>Neutral arbitration and mediation services for family, land, commercial and community disputes aiming for amicable settlement.</p>
+        </article>
+        <article class="card">
+          <h3>Community Outreach</h3>
+          <p>Workshops and legal literacy sessions to empower communities with knowledge of their rights and remedies under Ugandan law.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-strip">
+      <div class="wrap">
+        <div>
+          <strong>Email:</strong> <a href="mailto:TLAAC-U25@gmail.com">TLAAC-U25@gmail.com</a> |
+          <strong>Phone:</strong> <a href="tel:+256766028490">+256 766 028 490</a>
+        </div>
+        <div>
+          <a class="btn small" href="https://wa.me/256709118305" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="locations wrap">
+      <h2>Location</h2>
+      <p>Ntinda, Kampala, Uganda — we serve clients across Kampala and the surrounding districts. For appointments, contact us via phone, email or WhatsApp.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>The Legal Advisory Aid Camp - Uganda</h3>
+        <p>Ntinda, Kampala</p>
+        <p><a href="mailto:TLAAC-U25@gmail.com">TLAAC-U25@gmail.com</a> | <a href="tel:+256766028490">+256 766 028 490</a></p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <p><a href="services.html">Services</a> · <a href="team.html">Team</a> · <a href="privacy.html">Privacy</a></p>
+      </div>
+      <div>
+        <h4>Follow up</h4>
+        <p><a href="https://wa.me/256709118305" target="_blank" rel="noopener">WhatsApp Live Chat</a></p>
+      </div>
+    </div>
+    <div class="wrap copyright">
+      <small>© {year} The Legal Advisory Aid Camp - Uganda. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.site-footer small')[0].textContent = "© " + new Date().getFullYear() + " The Legal Advisory Aid Camp - Uganda. All rights reserved.";
+    function toggleNav(){
+      document.querySelector('.nav').classList.toggle('open');
+    }
+  </script>
+
+  <!-- WhatsApp floating button -->
+  <a class="whatsapp-float" href="https://wa.me/256709118305" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <img src="assets/wh-icon.svg" alt="WhatsApp" />
+  </a>
+</body>
+</html>

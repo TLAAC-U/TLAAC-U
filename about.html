@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — The Legal Advisory Aid Camp</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="TLAAC logo" class="logo" />
+        <span class="site-title">The Legal Advisory Aid Camp - Uganda</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>About Us</h1>
+    <p><strong>The Legal Advisory Aid Camp - Uganda (TLAAC-U)</strong> provides paralegal aid services and arbitration settlement arrangements. Based in Ntinda, Kampala, our mission is to increase access to justice, particularly for vulnerable and underserved people.</p>
+
+    <h2>Our Mission</h2>
+    <p>To provide timely, affordable and professional paralegal services and dispute resolution assistance to communities in Uganda.</p>
+
+    <h2>What we do</h2>
+    <ul>
+      <li>Provide paralegal assistance and documentation support.</li>
+      <li>Conduct mediation and arbitration sessions to settle disputes amicably.</li>
+      <li>Run legal literacy workshops and community outreach.</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap copyright">
+      <small>© {year} The Legal Advisory Aid Camp - Uganda</small>
+    </div>
+  </footer>
+
+  <script>function toggleNav(){document.querySelector('.nav').classList.toggle('open');}
+  document.querySelectorAll('.site-footer small')[0].textContent = "© " + new Date().getFullYear() + " The Legal Advisory Aid Camp - Uganda";</script>
+</body>
+</html>

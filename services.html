@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — TLAAC-U</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="TLAAC logo" class="logo" />
+        <span class="site-title">The Legal Advisory Aid Camp - Uganda</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Our Services</h1>
+
+    <section>
+      <h2>Paralegal Aid</h2>
+      <p>We assist with preparation of statements, affidavits, small claims, document filing guidance and referrals to qualified advocates when litigation is needed.</p>
+    </section>
+
+    <section>
+      <h2>Arbitration & Mediation</h2>
+      <p>Neutral arbitration and mediation services tailored for family, land and commercial disputes. Our goal is an efficient, fair and enforceable settlement.</p>
+    </section>
+
+    <section>
+      <h2>Community Workshops</h2>
+      <p>Legal literacy, rights awareness and practical sessions for community groups and civil society organisations.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap copyright">
+      <small>© {year} The Legal Advisory Aid Camp - Uganda</small>
+    </div>
+  </footer>
+
+  <script>function toggleNav(){document.querySelector('.nav').classList.toggle('open');}
+  document.querySelectorAll('.site-footer small')[0].textContent = "© " + new Date().getFullYear() + " The Legal Advisory Aid Camp - Uganda";</script>
+</body>
+</html>
